@@ -1,0 +1,26 @@
+.Card-Container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(500px, 16rem), 1fr));
+    max-width: 1080px;
+    background-color: rgba(229, 227, 255, 0.596);
+    margin:  auto !important;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.Card{
+    background-color: white;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 20px;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+
+.Card:hover{
+    outline: 2px rgb(132, 144, 255) solid;
+}

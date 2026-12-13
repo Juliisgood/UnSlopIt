@@ -1,0 +1,35 @@
+.Navbar{
+    background-color: rgb(224, 197, 255);
+    padding: 10px 50px;
+    color: rgb(10, 10, 10);
+    max-width: 1080px;
+    margin:  auto !important;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+
+
+
+.Navbar-Menu{
+    background-color: white;
+    padding: 5px 10px; 
+    border-radius: 100px;
+}
+
+.Navbar-Menu  button{
+    border-radius: 100px;
+    border: none;
+    padding: 10px;
+    /* color: white; */
+    background-color: white;
+    cursor: pointer;
+
+}
+
+.Navbar-Menu  button:hover{
+    background-color: whitesmoke;
+}
