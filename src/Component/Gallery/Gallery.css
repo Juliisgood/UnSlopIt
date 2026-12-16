@@ -22,6 +22,10 @@
     
 }
 
+.Gallery-Card:hover{
+    text-decoration: underline;
+}
+
 .Gallery-Card h3{
     font-weight: 500;
     color: rgb(31, 31, 31);

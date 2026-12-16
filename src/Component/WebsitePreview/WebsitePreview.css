@@ -1,0 +1,20 @@
+.WebsitePreview{
+    width: 100%;
+    height: 160px;
+    overflow: hidden;
+    position: relative;
+    background: white;
+}
+
+.WebsitePreviewFrame {
+    width: 500%;
+    height: 500%;
+    border: none;
+    transform: scale(0.2);
+    transform-origin: top left;
+    pointer-events: none;
+}
+
+
+
+

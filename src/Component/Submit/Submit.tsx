@@ -51,10 +51,11 @@ const Submit = ({ project, user}) => {
 
     return (
         <>
-        <button className="Submit-Button" type="button" onClick={handleSumit} disabled={saving} >{saving ? "submitting.." : "Submit slop"}</button>
+        <button className="Submit-Button" type="button" onClick={handleSumit} disabled={saving} >{saving ? "submitting.." : "Submit unSlop"}</button>
          {err && <p>{err}</p>}
         </>
     )
 }
 
 export default Submit
+

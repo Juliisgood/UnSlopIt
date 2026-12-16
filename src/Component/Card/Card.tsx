@@ -2,6 +2,7 @@ import './Card.css'
 import { supabase } from '../../Lib/Supabase'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
+import WebsitePreview from '../WebsitePreview/WbsitePreview'
 
 
 
@@ -13,7 +14,7 @@ const Card = () => {
         const getSlop = async () => {
             const { data, error } = await supabase
                 .from('projects')
-                .select('id, slug, title, description, difficulty',)
+                .select('id, slug, title, description, difficulty, initial_files',)
                 .order('created_at', { ascending: false })
 
             if (error) {
@@ -37,6 +38,7 @@ const Card = () => {
             {slop.map((value) => (
                 <Link className="Card" to={`editor/${value.slug}`}>
                     <button >
+                        <WebsitePreview files={value.initial_files} />
                         {/* <img src="" alt="" /> */}
                         <h3>{value.title}</h3>
                         <p>{value.description}</p>
@@ -47,5 +49,7 @@ const Card = () => {
         </div>
     )
 }
+
+
 
 export default Card 
