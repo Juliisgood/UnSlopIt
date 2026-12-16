@@ -1,0 +1,9 @@
+.Submit-Button{
+    background-color: rgb(24, 24, 24);
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    float: inline-end;
+    margin-top: 10px !important;
+    cursor: pointer;
+}

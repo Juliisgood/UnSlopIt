@@ -1,0 +1,33 @@
+.Gallery {
+    max-width: 1080px;
+    margin: 20px auto !important;
+    background-color: whitesmoke;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(500px, 16rem), 1fr));
+    padding: 10px;
+    gap: 10px;
+}
+
+
+
+
+.Gallery-Card {
+    background-color: white;
+    padding: 10px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: sans-serif;
+    
+}
+
+.Gallery-Card h3{
+    font-weight: 500;
+    color: rgb(31, 31, 31);
+}
+
+.Gallery-Card p{
+    color: gray;
+    font-weight: 400;
+}

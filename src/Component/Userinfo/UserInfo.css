@@ -1,0 +1,30 @@
+.UserInfo{
+    /* background-color: red; */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    text-align: start;
+}
+
+.UserInfo input{
+    /* height: 30px; */
+    padding: 10px;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+
+.UserInfo button{
+    padding: 15px;
+    color: white;
+    font-family: sans-serif;
+    
+    font-size: 16px;
+    background-color: rgb(34, 34, 34);
+    border-radius: 100px;
+    border: none;
+
+}

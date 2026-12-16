@@ -6,21 +6,27 @@
     margin:  auto !important;
     padding: 10px;
     border-radius: 10px;
+    gap: 10px;
 }
 
 .Card{
-    background-color: white;
-    border-radius: 10px;
-    border: none;
-    display: flex;
-    flex-direction: column;
-    justify-content: start;
-    align-items: start;
-    padding: 20px;
-    font-family: sans-serif;
+    text-decoration: none;
     cursor: pointer;
+   
 }
 
 .Card:hover{
-    outline: 2px rgb(132, 144, 255) solid;
+    text-decoration: underline;
 }
+
+.Card button{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    text-align: start;
+    padding: 20px;
+    background-color: white;
+    border: none;
+     font-family: sans-serif;
+}
+
