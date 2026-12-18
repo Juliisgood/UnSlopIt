@@ -17,3 +17,13 @@ export function SaveUser(name) {
     return user
 }
 
+export function GetVoterId() {
+    let id = localStorage.getItem('unslopit_voter_id');
+    if(!id){
+        id = crypto.randomUUID()
+        localStorage.setItem('unslopit_voter_id', id)
+    }
+
+    return id;
+}
+

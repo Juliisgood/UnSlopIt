@@ -18,7 +18,7 @@ const UserInfo = ({onSave}) => {
        
             
             <form className="UserInfo" onSubmit={handleSubmit}>
-                <p>Your name, Please!</p>
+                <p>Your name, Please! 😁</p>
                 <input type="text" placeholder="Jone Doe" value={name} onChange={(e) => setName(e.target.value)} maxLength={24} required />
                  
                 <button type="submit">Let's go in</button>

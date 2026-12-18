@@ -2,7 +2,8 @@ import { useEffect, useState } from "react"
 import { useParams } from "react-router"
 import { supabase } from "../../Lib/Supabase"
 import { Sandpack, SandpackLayout, SandpackPreview, SandpackProvider } from "@codesandbox/sandpack-react"
-
+import './Submission.css'
+import Navbar from "../Navbar/Navbar"
 
 
 const Submission = () => {
@@ -49,9 +50,10 @@ const Submission = () => {
     console.log(submission.template)
 
     return (
-       
-             <SandpackProvider>
-                <Sandpack   template={submission.template} files={submission.files} options={{readOnly: true}} theme='auto' />
+        
+             <SandpackProvider className="Submission">
+                <Navbar/>
+                <Sandpack  template={submission.template} files={submission.files} options={{readOnly: true}} theme='auto' />
             </SandpackProvider>
       
     )

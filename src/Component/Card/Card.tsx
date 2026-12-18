@@ -9,6 +9,7 @@ import WebsitePreview from '../WebsitePreview/WbsitePreview'
 const Card = () => {
     const [slop, setSlop] = useState([])
     const [err, setErr] = useState('')
+    const [loading, setLoading] = useState(true)
 
     useEffect(() => {
         const getSlop = async () => {
@@ -23,6 +24,8 @@ const Card = () => {
                 setSlop(data)
             }
 
+            setLoading(false)
+
         }
 
 
@@ -32,6 +35,15 @@ const Card = () => {
 
     console.log(err)
     console.log(slop)
+
+    if(loading){
+        return(
+            <div className='Editor-Loading' >
+                <p>Loading Slops, Please wait...</p>
+                <div className="Editor-Loading-Box"></div>
+            </div>
+        )
+    }
 
     return (
         <div className="Card-Container">

@@ -43,7 +43,15 @@ const Editor = () => {
     }, [slopSlog])
 
     if (loading) {
-        return <p>Loading Editor, Please</p>
+        return (
+            <>
+            <Navbar/>
+                <div className="Editor-Loading">
+                    <p>Loading Editor, Please wait...</p>
+                    <div className="Editor-Loading-Box"></div>
+                </div>
+            </>
+        )
     }
 
     if (!user) {

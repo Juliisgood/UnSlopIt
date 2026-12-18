@@ -1,16 +1,26 @@
 import { Link } from 'react-router'
 import './Navbar.css'
+import { useState } from 'react'
 
 
 
 const Navbar = () => {
+
+    const [menuOpen, setMenuOpen] = useState(false)
+
+    const closeMenu = () => {
+        setMenuOpen(false)
+    }
+
     return (
         <div className="Navbar">
-            <Link to={'/'} >
+            <Link to={'/'} onClick={closeMenu} >
                 <h2 className='Navbar-Logo'>unSlopIt 🌈</h2>
             </Link>
+
             
-            <div className='Navbar-Menu'>
+            
+            <div className={`Navbar-Menu ${menuOpen ? 'Navbar-Menu-Open' : ''}`}>
                 <Link to={'/'} >
                     <button>Home</button>
                 </Link>
@@ -25,6 +35,7 @@ const Navbar = () => {
                 </Link>
 
             </div>
+            <button className='Navbar-Toggle' onClick={() => setMenuOpen(!menuOpen)}  >{menuOpen ? 'x' : '☰'}</button>
         </div>
     )
 }

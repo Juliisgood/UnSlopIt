@@ -15,24 +15,23 @@
 }
 
 
-.Navbar-Logo{
-    
-}
-
-
 
 .Navbar-Menu{
+    display: flex;
     background-color: white;
     padding: 5px 10px; 
     border-radius: 100px;
     
 }
 
+.navbar-menu-open{
+    display: flex;
+}
+
 .Navbar-Menu  button{
     border-radius: 100px;
     border: none;
     padding: 10px;
-    /* color: white; */
     background-color: white;
     cursor: pointer;
 
@@ -41,3 +40,33 @@
 .Navbar-Menu  button:hover{
     background-color: whitesmoke;
 }
+
+.Navbar-Toggle{
+    display: none;
+    background: white;
+    border: none;
+    border-radius: 50%;
+    padding: 10px 13px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+@media (max-width: 650px) {
+    .Navbar-Toggle{
+        display: block;
+        margin-left: auto !important;
+    }
+
+    .Navbar-Menu {
+        display: none;
+        flex-direction: column;
+        border-radius: 1px;
+        
+    }
+
+    .Navbar-Menu-Open{
+        display: flex;
+    }
+}
+

@@ -8,7 +8,28 @@
     gap: 10px;
 }
 
+.Gallery-Loading{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
 
+.Gallery-Loading-Box{
+    width: 30px;
+    height: 30px;
+    border: 5px grey solid;
+    border-top: 5px black solid;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+}
 
 
 .Gallery-Card {

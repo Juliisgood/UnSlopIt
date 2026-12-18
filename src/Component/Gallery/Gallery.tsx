@@ -4,6 +4,7 @@ import { Link } from "react-router"
 import './Gallery.css'
 import Navbar from "../Navbar/Navbar"
 import WebsitePreview from "../WebsitePreview/WbsitePreview"
+import VoteButton from "../VoteButton/VoteButton"
 
 const Gallery = () => {
 
@@ -35,7 +36,14 @@ const Gallery = () => {
 
     if (loading) {
         return (
-            <p>Loading other participant submission</p>
+            <>
+                <Navbar />
+                <div className="Gallery-Loading">
+                    <p>Loading other participant submission</p>
+                    <div className="Gallery-Loading-Box"></div>
+                </div>
+            </>
+
         )
 
     }
@@ -57,17 +65,22 @@ const Gallery = () => {
 
 
 
+
     return (
         <>
-        <Navbar/>
+            <Navbar />
             <div className="Gallery">
-                {submission.map((data) => (
-                    <Link to={`/sumission/${data.id}`} key={data.id} className="Gallery-Card">
-                        <WebsitePreview files={data.files} />
-                        <h3>{data.title}</h3>
-                        <p>From {data.author_name}</p>
 
-                    </Link>
+                {submission.map((data) => (
+                    <div className="Gallery-Card" key={data.id}>
+                        <Link to={`/sumission/${data.id}`}  >
+                            <WebsitePreview files={data.files} />
+                            <h3>{data.title}</h3>
+                            <p>From {data.author_name}</p>
+
+                        </Link>
+                        <VoteButton submissionId={data.id} />
+                    </div>
                 ))}
             </div>
         </>
@@ -75,3 +88,6 @@ const Gallery = () => {
 }
 
 export default Gallery
+
+
+

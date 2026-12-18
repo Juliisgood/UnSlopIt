@@ -2,7 +2,7 @@
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(500px, 16rem), 1fr));
     max-width: 1080px;
-    background-color: rgba(229, 227, 255, 0.596);
+    /* background-color: rgba(229, 227, 255, 0.596); */
     margin:  auto !important;
     padding: 10px;
     border-radius: 10px;
@@ -25,7 +25,8 @@
     flex-direction: column;
     text-align: start;
     padding: 20px;
-    background-color: white;
+    background-color: rgb(255, 255, 255);
+    color: rgb(31, 31, 31);
     border: none;
      font-family: sans-serif;
 }
