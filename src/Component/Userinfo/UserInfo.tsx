@@ -2,11 +2,11 @@ import { useState } from "react"
 import { SaveUser } from "../../Lib/User";
 import './UserInfo.css'
 
-const UserInfo = ({onSave}) => {
+const UserInfo = ({onSave}: any) => {
 
     const [name, setName] = useState('')
 
-    const handleSubmit = (e) => {
+    const handleSubmit = (e:any) => {
         e.preventDefault();
 
         if(!name.trim()) return;

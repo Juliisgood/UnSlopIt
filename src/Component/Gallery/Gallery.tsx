@@ -8,7 +8,7 @@ import VoteButton from "../VoteButton/VoteButton"
 
 const Gallery = () => {
 
-    const [submission, setSubmission] = useState([])
+    const [submission, setSubmission] = useState<any[]>([])
     const [loading, setLoading] = useState(true)
     const [err, setErr] = useState("")
 

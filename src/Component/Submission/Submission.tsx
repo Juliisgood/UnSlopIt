@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import { useParams } from "react-router"
 import { supabase } from "../../Lib/Supabase"
-import { Sandpack, SandpackLayout, SandpackPreview, SandpackProvider } from "@codesandbox/sandpack-react"
+import { Sandpack, SandpackProvider } from "@codesandbox/sandpack-react"
 import './Submission.css'
 import Navbar from "../Navbar/Navbar"
 
@@ -10,7 +10,7 @@ const Submission = () => {
 
     const { id } = useParams()
 
-    const [submission, setSubmission] = useState(null)
+    const [submission, setSubmission] = useState<any>(null)
     const [loading, setLoading] = useState(true)
     const [err, setErr] = useState("")
 

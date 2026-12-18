@@ -6,7 +6,7 @@ export function GetUser() {
     return user ? JSON.parse(user) : null;
 }
 
-export function SaveUser(name) {
+export function SaveUser(name : string) {
     const user = {
         id:crypto.randomUUID(),
         name:name.trim()

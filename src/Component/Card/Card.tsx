@@ -7,7 +7,7 @@ import WebsitePreview from '../WebsitePreview/WbsitePreview'
 
 
 const Card = () => {
-    const [slop, setSlop] = useState([])
+    const [slop, setSlop] = useState<any[]>([])
     const [err, setErr] = useState('')
     const [loading, setLoading] = useState(true)
 

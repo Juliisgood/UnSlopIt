@@ -6,7 +6,7 @@ import './Submit.css'
 
 
 
-const Submit = ({ project, user}) => {
+const Submit = ({ project, user}: any) => {
 
     const { sandpack } = useSandpack()
     const navigate = useNavigate()

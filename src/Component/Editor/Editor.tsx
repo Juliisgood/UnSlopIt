@@ -1,4 +1,4 @@
-import { Sandpack, SandpackCodeEditor, SandpackLayout, SandpackPreview, SandpackProvider } from "@codesandbox/sandpack-react"
+import {  SandpackCodeEditor, SandpackLayout, SandpackPreview, SandpackProvider } from "@codesandbox/sandpack-react"
 import './Editor.css'
 import { supabase } from "../../Lib/Supabase"
 import { useEffect, useState } from "react"
@@ -13,7 +13,7 @@ const Editor = () => {
 
     const { slopSlog } = useParams()
     const [err, setErr] = useState('')
-    const [slop, setSlop] = useState(null)
+    const [slop, setSlop] = useState<any>(null)
     const [loading, setLoading] = useState(true)
     const [user, setUser] = useState(GetUser)
 
@@ -56,6 +56,10 @@ const Editor = () => {
 
     if (!user) {
         return <UserInfo onSave={setUser} />
+    }
+
+    if(err) {
+        return <p>Somting went wrong</p>
     }
 
     return (

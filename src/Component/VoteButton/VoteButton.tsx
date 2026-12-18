@@ -1,12 +1,11 @@
 import { useEffect, useState } from "react"
 import { GetVoterId } from "../../Lib/User"
-import { supabase } from "../../Lib/Supabase"
 import './VoteButton.css'
 import { addVote, LoadVotesDB, RemoveVote } from "../../Lib/Votes"
 
 
 
-const VoteButton = ({ submissionId }: any) => {
+const VoteButton = ({ submissionId } : { submissionId: string }) => {
     const [votes, setVotes] = useState(0)
     const [voted, setVoted] = useState(false)
     const [loading, setLoading] = useState(true)
@@ -22,8 +21,8 @@ const VoteButton = ({ submissionId }: any) => {
             if (results.error) {
                 setErr(results.error.message)
             } else {
-                setVotes(results.count)
-                setVoted(results.voted)
+                setVotes(results.count ?? 0)
+                setVoted(results.voted ?? false)
             }
             setLoading(false)
         }

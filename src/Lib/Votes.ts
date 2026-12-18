@@ -1,6 +1,6 @@
 import { supabase } from "./Supabase";
 
-export async  function  LoadVotesDB(submissionId, voterId) {
+export async  function  LoadVotesDB(submissionId: string, voterId: string) {
     const {count, error}  = await supabase
     .from('votes')
     .select("*", {count:"exact", head:true})
@@ -27,7 +27,7 @@ export async  function  LoadVotesDB(submissionId, voterId) {
 
 
 
-export async function addVote(submissionId, voterId) {
+export async function addVote(submissionId: string, voterId: string) {
     return await supabase
     .from("votes")
     .insert({
@@ -37,7 +37,7 @@ export async function addVote(submissionId, voterId) {
 }
 
 
-export async function RemoveVote(submissionId, voterId){
+export async function RemoveVote(submissionId: string, voterId: string){
     return await supabase
     .from("votes")
     .delete()
