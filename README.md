@@ -1,75 +1,63 @@
-# React + TypeScript + Vite
+Please not - this is not ai mode project, this whole temple come from vite by default - if you see some files with 100 lines of code with 0 secand time then you know whos to blame (its react template not me)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## unslopit
 
-Currently, two official plugins are available:
+unslopit is a small web design platform whare you can take genrice slop/ai genrateed web component and turn them into your own design style like a PRO
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+Pick SLOP - redesign it - share to the community
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Unslopit design editor](./Screenshot%202026-12-18%20at%2009-54-15%20vite-project.png)
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Why i made this?
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+As we see a lot of ai slop website/app looks the same. So i wanted to create a place whare builder reshape the internet their own way
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Features
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Small ui design challenges
+Html and css editor with live preview
+Public submission gallery
+Read only source code for submission
+Upvote your favourite design
+No account needed
 
+### Tech stack
+
+React + typescript and vite
+Plain css
+Sandpack editor
+Supabase
+
+
+### wants to run locally?
+
+step 1 -  Clone the repo and install and dep
+
+step 2 - open root folder in CMD and run command bleow
+
+```bash 
+npm insall
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+step 3 - set up  the `projects`, `submission` and `votes` table in supabase and configure the database connection using `src/Lib/Supabase.ts`
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+step 4 - start dev server
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run dev
 ```
+
+
+### Build and preview
+
+
+```bash
+npm run build
+npm run preview
+```
+
+
+Made by juli, who enjoys building things
+
